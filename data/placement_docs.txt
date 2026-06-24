@@ -1,0 +1,23 @@
+[DOC: Infosys Eligibility]
+Infosys requires minimum CGPA of 6.5 for all branches. No active backlogs at time of interview. Eligible branches: CSE, IT, ECE, EEE, Mechanical, Civil. Roles offered: Systems Engineer (fresher), Digital Specialist Engineer (CGPA 7.5+). No year-back allowed.
+
+[DOC: TCS Selection Process]
+TCS requires minimum CGPA 6.0 with no active backlogs. Selection has 4 rounds: TCS NQT aptitude test, Technical interview, Managerial interview, HR interview. Focus areas: data structures, DBMS, OS, aptitude. Roles: Assistant System Engineer.
+
+[DOC: Internship Credit Policy]
+Internships of 4-8 weeks in summer earn 2 academic credits. 6-month industry placement earns 6 credits. Students must register with placement office within 7 days of joining. Completion certificate and project report required within 2 weeks of return. Minimum CGPA 6.0 required.
+
+[DOC: Resume Guidelines]
+Resume must be 1 page. Use Times New Roman or Arial, size 11-12pt. Sections: Objective, Education, Skills, Projects, Internships, Achievements. CSE students: include GitHub links, frameworks. ECE students: include VLSI, embedded systems. No photos or personal details. Submit as PDF verified by placement cell.
+
+[DOC: Interview Preparation]
+Technical topics: data structures (arrays, linked lists, trees, graphs), algorithms, DBMS SQL and normalization, OS process management, CN OSI model TCP/IP. Practice on HackerRank and LeetCode. HR preparation: tell me about yourself, strengths/weaknesses, why this company. Formal attire mandatory. Carry 5 resume copies, ID proof, marksheets.
+
+[DOC: Placement Policies]
+Students allowed in only 2 simultaneous placement drives. Must withdraw from all drives after receiving an offer unless dream company with CTC above 8 LPA. Below 75% attendance leads to debarment. Notify placement cell within 24 hours of receiving any offer. Violations lead to 1-year debarment. PPO from internship supersedes all other placement slots.
+
+[DOC: Wipro and Cognizant]
+Wipro requires CGPA 6.0+ with no active backlogs. All branches eligible. Wipro NTH is entry-level test. Cognizant requires CGPA 6.0+. GenC roles open to all branches; GenC Next (higher package) requires CGPA 7.5+ and strong coding skills. Both conduct online assessments followed by HR round.
+
+[DOC: Placement Schedule]
+Placement season begins August every year for final year students. Pre-placement talks from July onwards. Portal registration deadline: June 30th. Mock aptitude tests every Saturday June to August. Interview workshops in collaboration with industry mentors. Contact: Dr. Ravi Kumar, Room 204, placements@college.edu.
