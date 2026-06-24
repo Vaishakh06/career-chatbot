@@ -2,6 +2,6 @@
 __pycache__/
 *.pyc
 data/faiss_index/
-backend/.env.*
+backend/.env
 node_modules/
 frontend/dist/
