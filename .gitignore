@@ -1,7 +1,7 @@
-venv/
+.venv/
 __pycache__/
 *.pyc
 data/faiss_index/
-.env
+backend/.env.*
 node_modules/
 frontend/dist/
