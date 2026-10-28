@@ -69,6 +69,8 @@ Create a `.env` file inside the `backend` folder and add your Groq key:
 
 ```env
 GROQ_API_KEY=your_groq_api_key_here
+# Optional; set to a model available to your Groq account.
+GROQ_MODEL=openai/gpt-oss-20b
 ```
 
 ### 5. Build the vector index (optional if index already exists)
